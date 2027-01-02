@@ -5,11 +5,8 @@ stages:
     deps:
       - src/preprocess.py
       - data/raw/tickets.csv
-<<<<<<< HEAD
     params:
       - preprocess
-=======
->>>>>>> 66a0430006d6832d3046b264a90b1eaa7bc326b1
     outs:
       - data/processed/train.csv
       - data/processed/test.csv
@@ -20,13 +17,8 @@ stages:
       - src/train.py
       - data/processed/train.csv
       - data/processed/test.csv
-<<<<<<< HEAD
     params:
       - train
     outs:
       - models/logisticregression_model.pkl
       - models/randomforest_model.pkl
-=======
-    outs:
-      - models/ticket_router_model.pkl
->>>>>>> 66a0430006d6832d3046b264a90b1eaa7bc326b1
