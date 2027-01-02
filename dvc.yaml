@@ -1,5 +1,8 @@
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> a26be4fe2981d5c483fdbc6b76c4a3d655bac435
 stages:
   preprocess:
     cmd: python src/preprocess.py

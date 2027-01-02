@@ -1,0 +1,24 @@
+artifact_path: /content/ticketrouter/mlruns/2/models/m-a22b2ee05a164e1491614d1f9cb8d2ff/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.6.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.19.0
+model_id: m-a22b2ee05a164e1491614d1f9cb8d2ff
+model_size_bytes: 7452076
+model_uuid: m-a22b2ee05a164e1491614d1f9cb8d2ff
+prompts: null
+run_id: 3aee9a972c0248fdba6686ffda57b5e4
+utc_time_created: '2027-01-02 11:36:26.284478'

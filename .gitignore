@@ -1,0 +1,6 @@
+
+# DVC processed data
+data/processed/
+
+# DVC model outputs
+models/*.pkl
