@@ -10,3 +10,6 @@ data/processed/
 
 # DVC model outputs
 models/*.pkl
+
+# DVC processed data
+data/processed/
